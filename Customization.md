@@ -4,7 +4,8 @@
 
 1. Close Brave and open the registry editor app
 2. Open the `HKEY_LOCAL_MACHINE` folder, then `Software` inside that, and `Policies` inside that. Then open `BraveSoftware` and finally `Brave`.
-3. Find the modification you want to remove, they should all be named appropriately (you can click on it to select it)
+3. Find the modification you want to remove, they should all be named appropriately (you can click on it to select it) *Finish explanation later*
+4. Open Brave and verify that your changes have been applied by visiting `brave://policy`
 
 ## Linux
 
