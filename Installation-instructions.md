@@ -15,7 +15,7 @@
 3. Run the following commands: `sudo mkdir /etc/brave/policies/managed -p` then `sudo cp ~/Downloads/brave_debullshitinator-policies.json /etc/brave/policies/managed` (if you download the file to a directory other than ~/Downloads you will need to change the command to match).
 4. You can now open Brave and to verify that the changes were applied, you can visit `brave://policy` and it should show multiple policies applied.
 
-## Gnome file 
+## Gnome files
 
 1. Download `brave_debullshitinator-policies.json` file from the [releases](https://github.com/MulesGaming/brave-debullshitinator/releases/) page.
 2. Close Brave and open Gnome files.
