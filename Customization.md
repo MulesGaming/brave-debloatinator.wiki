@@ -1,1 +1,13 @@
 # Remove modification
+
+## Windows
+
+## Linux
+
+### Command line
+
+1. Close Brave and open your terminal
+2. Run the following command: `sudo nano /etc/brave/policies/managed/brave_debullshitinator-policies.json`
+3. Find the modification you want to remove, they should all be named appropriately, and change the value to the opposite of what it is now (i.e to enable AI change `BraveAIChatEnabled` from false to true). To change the new tab page change the website inside the quotes to another website i.e to change it from duckduckgo to brave search set it to `https://search.brave.com/`.
+4. Press `Control + S` and `Control + X` to save your changes.
+5. Open Brave and verify that your changes have been applied by visiting `brave://policy`
