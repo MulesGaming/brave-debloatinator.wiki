@@ -8,6 +8,14 @@
 
 # Linux
 
+## Installation script
+
+1. Download `brave-bullshitinator-linux-install.sh` from [releases](https://github.com/MulesGaming/brave-debullshitinator/releases/)
+2. Open your terminal
+3. Type cd ~/Downloads or wherever you downloaded the file
+4. Run `./brave-bullshitinator-linux-install.sh` (It may make you enter your password)
+5. You can now open Brave and to verify that the changes were applied, you can visit `brave://policy` and it should show multiple policies applied.
+
 ## Command line
 
 1. Download `brave_debullshitinator-policies.json` file from the [releases](https://github.com/MulesGaming/brave-debullshitinator/releases/) page.
