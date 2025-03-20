@@ -42,4 +42,4 @@ By applying group policies, Brave will [force disable secure dns](https://issues
 
 - `off`: Disables secure dns
 - `automatic`: Enable secure dns with insecure fallback  **_defualt_**
-- `secure`: Enable secure dns without insecure fallback
+- `secure`: Enable secure dns without insecure fallback. You will also have to add the `DnsOverHttpsTemplates` policy and set it to your url in the format of https://dns.example.net/dns-query{?dns} if you use this option.
