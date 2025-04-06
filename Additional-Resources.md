@@ -17,25 +17,25 @@ DNS blacklists
 
 This is a list of domains used by Brave for telemetry/tracking. They can be blocked if your using a network dns server that lets you, such as [PiHole](https://pi-hole.net/) or [AdGuard](https://adguard.com/en/welcome.html).
 
-`p3a.brave.com`
-`rewards.brave.com`
-`api.rewards.brave.com`
-`grant.rewards.brave.com`
-`variations.brave.com`
-`laptop-updates.brave.com`
-`static.brave.com`
-`static1.brave.com`
-`crlsets.brave.com`
-`ads.brave.com`
-`ads-admin.brave.com`
-`ads-help.brave.com`
-`referrals.brave.com`
-`analytics.brave.com`
-`search.anonymous.ads.brave.com`
-`p3a.brave.com`
-`variations.brave.com`
-`star-randsrv.bsg.brave.com`
-`usage-ping.brave.com`
+`p3a.brave.com`  
+`rewards.brave.com`  
+`api.rewards.brave.com`  
+`grant.rewards.brave.com`  
+`variations.brave.com`  
+`laptop-updates.brave.com`  
+`static.brave.com`  
+`static1.brave.com`  
+`crlsets.brave.com`  
+`ads.brave.com`  
+`ads-admin.brave.com`  
+`ads-help.brave.com`  
+`referrals.brave.com`  
+`analytics.brave.com`  
+`search.anonymous.ads.brave.com`  
+`p3a.brave.com`  
+`variations.brave.com`  
+`star-randsrv.bsg.brave.com`  
+`usage-ping.brave.com`  
 
 # Flags
 
