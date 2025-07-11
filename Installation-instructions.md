@@ -8,7 +8,7 @@
 
 # Linux
 
-## Installation script
+## Installation script (recommended)
 
 1. Open your terminal
 2. Copy the following bash command into your terminal: `bash <(curl -s https://raw.githubusercontent.com/MulesGaming/brave-debloatinator/main/brave-bullshitinator-linux-install.sh)`
